@@ -1,0 +1,513 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Eluru Bhanushankar — Software Developer</title>
+  <link rel="stylesheet" href="style.css" />
+  <!-- Fonts: Bebas Neue for display, DM Sans for body -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;1,9..40,300&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- ═══════════════════════════════ CANVAS BACKGROUND ═══════════ -->
+  <canvas id="bg-canvas"></canvas>
+
+  <!-- ═══════════════════════════════ CURSOR ═══════════════════════ -->
+  <div class="cursor-dot" id="cursor-dot"></div>
+  <div class="cursor-ring" id="cursor-ring"></div>
+
+  <!-- ═══════════════════════════════ NAVBAR ════════════════════════ -->
+  <nav id="navbar">
+    <div class="nav-inner">
+      <a href="#home" class="nav-logo">
+        <span class="logo-bracket">[</span>EB<span class="logo-bracket">]</span>
+      </a>
+      <ul class="nav-links">
+        <li><a href="#home" class="nav-link active" data-section="home">Home</a></li>
+        <li><a href="#about" class="nav-link" data-section="about">About</a></li>
+        <li><a href="#skills" class="nav-link" data-section="skills">Skills</a></li>
+        <li><a href="#projects" class="nav-link" data-section="projects">Projects</a></li>
+        <li><a href="#achievements" class="nav-link" data-section="achievements">Achievements</a></li>
+        <li><a href="#contact" class="nav-link" data-section="contact">Contact</a></li>
+      </ul>
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+    <div class="mobile-menu" id="mobile-menu">
+      <ul>
+        <li><a href="#home" class="mob-link">Home</a></li>
+        <li><a href="#about" class="mob-link">About</a></li>
+        <li><a href="#skills" class="mob-link">Skills</a></li>
+        <li><a href="#projects" class="mob-link">Projects</a></li>
+        <li><a href="#achievements" class="mob-link">Achievements</a></li>
+        <li><a href="#contact" class="mob-link">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- ═══════════════════════════════ HERO ═════════════════════════ -->
+  <section id="home" class="section hero-section">
+    <div class="hero-grid-overlay"></div>
+    <div class="hero-inner">
+      <!-- LEFT -->
+      <div class="hero-left reveal-left">
+        <div class="hero-tag">
+          <span class="tag-dot"></span>
+          <span class="mono">Available for opportunities</span>
+        </div>
+        <h1 class="hero-name">
+          <span class="name-line">Eluru</span>
+          <span class="name-line accent-stroke">Bhanushankar</span>
+        </h1>
+        <div class="hero-roles">
+          <span class="role-prefix mono">$ whoami → </span>
+          <span class="typewriter" id="typewriter"></span>
+          <span class="cursor-blink">_</span>
+        </div>
+        <p class="hero-desc">
+          CS student crafting intelligent systems at the intersection of
+          <em>competitive programming</em>, <em>machine learning</em>, and
+          <em>backend engineering</em>.
+        </p>
+        <div class="hero-ctas">
+          <a href="#projects" class="btn btn-primary">
+            <span>View My Work</span>
+            <svg width="16" height="16" viewBox="0 0 16 16"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" fill="none"/></svg>
+          </a>
+          <a href="https://mail.google.com/mail/?view=cm&to=elurubhanushankar@gmail.com" target="_blank" class="btn btn-ghost">
+  Get in Touch
+</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat-item">
+            <span class="stat-num">4+</span>
+            <span class="stat-label">AI Projects</span>
+          </div>
+          <div class="stat-divider"></div>
+          <div class="stat-item">
+            <span class="stat-num">3</span>
+            <span class="stat-label">Hackathon Awards</span>
+          </div>
+          <div class="stat-divider"></div>
+          <div class="stat-item">
+            <span class="stat-num">★★</span>
+            <span class="stat-label">CodeChef</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- RIGHT -->
+      <div class="hero-right reveal-right">
+        <div class="avatar-frame">
+          <div class="avatar-ring ring-1"></div>
+          <div class="avatar-ring ring-2"></div>
+          <div class="avatar-ring ring-3"></div>
+          <div class="avatar-img-wrap">
+            <!-- Placeholder avatar with initials -->
+            <div class="avatar-placeholder">EB</div>
+          </div>
+          <div class="avatar-badge">
+            <svg width="14" height="14" viewBox="0 0 14 14"><circle cx="7" cy="7" r="6" fill="var(--cyan)" opacity=".2"/><circle cx="7" cy="7" r="3" fill="var(--cyan)"/></svg>
+            <span class="mono">Open to work</span>
+          </div>
+          <!-- Floating code snippets -->
+          <div class="float-chip chip-1 mono">AI · ML</div>
+          <div class="float-chip chip-2 mono">C++ · Python</div>
+          <div class="float-chip chip-3 mono">FastAPI</div>
+        </div>
+      </div>
+    </div>
+    <div class="scroll-hint">
+      <div class="scroll-line"></div>
+      <span class="mono">scroll</span>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════ ABOUT ════════════════════════ -->
+  <section id="about" class="section about-section">
+    <div class="container">
+      <div class="section-header reveal-up">
+        <span class="section-num mono">01.</span>
+        <h2 class="section-title">About Me</h2>
+        <div class="section-line"></div>
+      </div>
+      <div class="about-body">
+        <div class="about-text reveal-up">
+          <p>
+            I'm a <strong>Computer Science student</strong> with a strong foundation in
+            Data Structures, Algorithms, and AI-driven applications. My work lives at
+            the intersection of intelligent backend systems and elegant solutions to
+            complex problems.
+          </p>
+          <p>
+            As an active <strong>competitive programmer</strong>, I regularly solve
+            algorithmic challenges and participate in contests — sharpening my ability
+            to think under pressure and craft optimal solutions.
+          </p>
+          <p>
+            I enjoy building <strong>real-world systems</strong> using NLP, machine
+            learning, and backend technologies like FastAPI — turning raw data into
+            meaningful, actionable intelligence.
+          </p>
+          <div class="about-meta">
+            <div class="meta-item">
+              <span class="mono meta-key">Location</span>
+              <span>Vizianagaram, Andhra Pradesh, India</span>
+            </div>
+            <div class="meta-item">
+              <span class="mono meta-key">Focus</span>
+              <span>AI · Backend · Competitive Programming</span>
+            </div>
+            <div class="meta-item">
+              <span class="mono meta-key">Status</span>
+              <span class="status-badge">Actively seeking opportunities</span>
+            </div>
+          </div>
+        </div>
+        <div class="about-visual reveal-right">
+          <div class="code-block">
+            <div class="code-header">
+              <span class="code-dot red"></span>
+              <span class="code-dot yellow"></span>
+              <span class="code-dot green"></span>
+              <span class="code-title mono">profile.py</span>
+            </div>
+            <pre class="code-body mono"><span class="c-kw">class</span> <span class="c-cls">Developer</span>:
+  name = <span class="c-str">"Eluru Bhanushankar"</span>
+  role = <span class="c-str">"Software Developer"</span>
+
+  skills = [
+    <span class="c-str">"C++"</span>, <span class="c-str">"Python"</span>, <span class="c-str">"Java"</span>,
+    <span class="c-str">"FastAPI"</span>, <span class="c-str">"NLP"</span>, <span class="c-str">"ML"</span>
+  ]
+
+  passions = [
+    <span class="c-str">"Competitive Programming"</span>,
+    <span class="c-str">"AI Systems"</span>,
+    <span class="c-str">"Backend Engineering"</span>
+  ]
+
+  <span class="c-kw">def</span> <span class="c-fn">greet</span>(self):
+    <span class="c-kw">return</span> <span class="c-str">"Let's build something great!"</span></pre>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════ SKILLS ═══════════════════════ -->
+  <section id="skills" class="section skills-section">
+    <div class="container">
+      <div class="section-header reveal-up">
+        <span class="section-num mono">02.</span>
+        <h2 class="section-title">Skills</h2>
+        <div class="section-line"></div>
+      </div>
+
+      <div class="skills-grid reveal-up">
+
+        <div class="skill-category">
+          <h3 class="cat-title">
+            <span class="cat-icon">⌨</span> Languages
+          </h3>
+          <div class="skill-tags">
+            <span class="skill-tag" data-level="95">C</span>
+            <span class="skill-tag" data-level="92">C++</span>
+            <span class="skill-tag" data-level="90">Python</span>
+            <span class="skill-tag" data-level="80">Java</span>
+          </div>
+        </div>
+
+        <div class="skill-category">
+          <h3 class="cat-title">
+            <span class="cat-icon">🌐</span> Web & APIs
+          </h3>
+          <div class="skill-tags">
+            <span class="skill-tag" data-level="85">HTML</span>
+            <span class="skill-tag" data-level="80">CSS</span>
+            <span class="skill-tag" data-level="75">JavaScript</span>
+            <span class="skill-tag" data-level="88">FastAPI</span>
+          </div>
+        </div>
+
+        <div class="skill-category">
+          <h3 class="cat-title">
+            <span class="cat-icon">🗄</span> Databases
+          </h3>
+          <div class="skill-tags">
+            <span class="skill-tag" data-level="82">SQL</span>
+            <span class="skill-tag" data-level="78">MongoDB</span>
+          </div>
+        </div>
+
+        <div class="skill-category">
+          <h3 class="cat-title">
+            <span class="cat-icon">🤖</span> AI / ML
+          </h3>
+          <div class="skill-tags">
+            <span class="skill-tag" data-level="87">NLP</span>
+            <span class="skill-tag" data-level="85">Machine Learning</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════ PROJECTS ═════════════════════ -->
+  <section id="projects" class="section projects-section">
+    <div class="container">
+      <div class="section-header reveal-up">
+        <span class="section-num mono">03.</span>
+        <h2 class="section-title">Projects</h2>
+        <div class="section-line"></div>
+      </div>
+
+      <div class="projects-grid">
+
+        <!-- Project 1 -->
+        <div class="proj-card reveal-up" style="--delay:.1s">
+          <div class="proj-glow"></div>
+          <div class="proj-header">
+            <span class="proj-icon">⚡</span>
+            <div class="proj-links">
+              <a href="#" class="proj-link" aria-label="GitHub">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.531 1.032 1.531 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.745 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z"/></svg>
+              </a>
+              <a href="#" class="proj-link" aria-label="External">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6M15 3h6v6M10 14L21 3"/></svg>
+              </a>
+            </div>
+          </div>
+          <h3 class="proj-title">QuantumQuery.AI</h3>
+          <p class="proj-desc">Natural Language to SQL system for retail insights. Enables non-technical users to query databases using plain English, powered by transformer-based NLP models.</p>
+          <div class="proj-stack">
+            <span class="stack-tag">Python</span>
+            <span class="stack-tag">NLP</span>
+            <span class="stack-tag">FastAPI</span>
+            <span class="stack-tag">SQL</span>
+          </div>
+        </div>
+
+        <!-- Project 2 -->
+        <div class="proj-card reveal-up" style="--delay:.2s">
+          <div class="proj-glow"></div>
+          <div class="proj-header">
+            <span class="proj-icon">🌊</span>
+            <div class="proj-links">
+              <a href="https://github.com/Bhanushankar14" class="proj-link" aria-label="GitHub" target="_blank">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.531 1.032 1.531 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.745 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z"/></svg>
+              </a>
+            </div>
+          </div>
+          <h3 class="proj-title">Bhujal Bot</h3>
+          <p class="proj-desc">Multilingual AI chatbot for groundwater data — Smart India Hackathon project. Supports regional Indian languages for accessible groundwater information retrieval.</p>
+          <div class="proj-stack">
+            <span class="stack-tag">Python</span>
+            <span class="stack-tag">NLP</span>
+            <span class="stack-tag">MongoDB</span>
+            <span class="stack-tag">FastAPI</span>
+          </div>
+        </div>
+
+        <!-- Project 3 -->
+        <div class="proj-card reveal-up" style="--delay:.3s">
+          <div class="proj-glow"></div>
+          <div class="proj-header">
+            <span class="proj-icon">🔍</span>
+            <div class="proj-links">
+              <a href="https://github.com/Bhanushankar14" class="proj-link" aria-label="GitHub" target="_blank">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.531 1.032 1.531 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.745 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z"/></svg>
+              </a>
+            </div>
+          </div>
+          <h3 class="proj-title">Candidate Search</h3>
+          <p class="proj-desc">NLP-based semantic candidate matching system. Uses vector embeddings and similarity search to match resumes with job descriptions intelligently.</p>
+          <div class="proj-stack">
+            <span class="stack-tag">Python</span>
+            <span class="stack-tag">NLP</span>
+            <span class="stack-tag">ML</span>
+            <span class="stack-tag">FastAPI</span>
+          </div>
+        </div>
+
+        <!-- Project 4 -->
+        <div class="proj-card reveal-up" style="--delay:.4s">
+          <div class="proj-glow"></div>
+          <div class="proj-header">
+            <span class="proj-icon">📊</span>
+            <div class="proj-links">
+              <a href="https://github.com/Bhanushankar14" class="proj-link" aria-label="GitHub" target="_blank">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.531 1.032 1.531 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.745 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z"/></svg>
+              </a>
+            </div>
+          </div>
+          <h3 class="proj-title">LogSense AI</h3>
+          <p class="proj-desc">AI-based log classification system that automatically categorizes server logs by severity and type, reducing manual triage time in production environments.</p>
+          <div class="proj-stack">
+            <span class="stack-tag">Python</span>
+            <span class="stack-tag">ML</span>
+            <span class="stack-tag">NLP</span>
+            <span class="stack-tag">FastAPI</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════ ACHIEVEMENTS ══════════════════ -->
+  <section id="achievements" class="section achievements-section">
+    <div class="container">
+      <div class="section-header reveal-up">
+        <span class="section-num mono">04.</span>
+        <h2 class="section-title">Achievements</h2>
+        <div class="section-line"></div>
+      </div>
+
+      <div class="timeline reveal-up">
+
+        <div class="tl-item">
+          <div class="tl-dot">
+            <div class="tl-dot-inner"></div>
+          </div>
+          <div class="tl-content">
+            <div class="tl-badge winner">🏆 Winner</div>
+            <h3 class="tl-title">Hack2Impact 2025</h3>
+            <p class="tl-desc">Secured first place out of hundreds of teams with an AI-driven solution addressing a real-world social impact challenge.</p>
+            <span class="tl-year mono">2025</span>
+          </div>
+        </div>
+
+        <div class="tl-item">
+          <div class="tl-dot">
+            <div class="tl-dot-inner"></div>
+          </div>
+          <div class="tl-content">
+            <div class="tl-badge finalist">🥇 Finalist</div>
+            <h3 class="tl-title">Smart India Hackathon 2025</h3>
+            <p class="tl-desc">Reached the national finals of India's largest hackathon with Bhujal Bot — a multilingual AI system for groundwater data access.</p>
+            <span class="tl-year mono">2025</span>
+          </div>
+        </div>
+
+        <div class="tl-item">
+          <div class="tl-dot">
+            <div class="tl-dot-inner"></div>
+          </div>
+          <div class="tl-content">
+            <div class="tl-badge finalist">🥇 Finalist</div>
+            <h3 class="tl-title">Quantum Valley Hackathon</h3>
+            <p class="tl-desc">Advanced to the finals with a cutting-edge AI project, competing against top engineering talent from across the region.</p>
+            <span class="tl-year mono">2025</span>
+          </div>
+        </div>
+
+        <div class="tl-item">
+          <div class="tl-dot">
+            <div class="tl-dot-inner"></div>
+          </div>
+          <div class="tl-content">
+            <div class="tl-badge rating">⭐ 2-Star Rated</div>
+            <h3 class="tl-title">CodeChef — 2-Star Coder</h3>
+            <p class="tl-desc">Achieved 2-star status on CodeChef through consistent competitive programming practice and ranked contests.</p>
+            <span class="tl-year mono">Ongoing</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════ CONTACT ═══════════════════════ -->
+  <section id="contact" class="section contact-section">
+    <div class="container">
+      <div class="section-header reveal-up">
+        <span class="section-num mono">05.</span>
+        <h2 class="section-title">Contact</h2>
+        <div class="section-line"></div>
+      </div>
+
+      <div class="contact-body">
+        <div class="contact-cta reveal-up">
+          <h3 class="contact-headline">Let's build something<br><span class="accent-text">remarkable</span> together.</h3>
+          <p class="contact-sub">Whether it's an AI project, a backend system, or an exciting hackathon — I'm always open to great conversations and collaborations.</p>
+        </div>
+
+        <div class="contact-cards reveal-up">
+
+          <a href="mailto:elurubhanushankar@gmail.com" class="contact-card">
+            <div class="cc-icon email-icon">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/></svg>
+            </div>
+            <div class="cc-info">
+              <span class="cc-label mono">Email</span>
+              <span class="cc-value">elurubhanushankar@gmail.com</span>
+            </div>
+            <div class="cc-arrow">→</div>
+          </a>
+
+          <a href="tel:+917981274314" class="contact-card">
+            <div class="cc-icon phone-icon">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/></svg>
+            </div>
+            <div class="cc-info">
+              <span class="cc-label mono">Phone</span>
+              <span class="cc-value">+91 7981274314</span>
+            </div>
+            <div class="cc-arrow">→</div>
+          </a>
+
+          <a href="https://github.com/Bhanushankar14" class="contact-card" target="_blank" rel="noopener">
+            <div class="cc-icon github-icon">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.531 1.032 1.531 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.745 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z"/></svg>
+            </div>
+            <div class="cc-info">
+              <span class="cc-label mono">GitHub</span>
+              <span class="cc-value">github.com/Bhanushankar14</span>
+            </div>
+            <div class="cc-arrow">→</div>
+          </a>
+
+          <a href="https://www.linkedin.com/in/eluru-bhanushankar-8374b82a0/" class="contact-card" target="_blank" rel="noopener">
+            <div class="cc-icon linkedin-icon">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M16 8a6 6 0 016 6v7h-4v-7a2 2 0 00-2-2 2 2 0 00-2 2v7h-4v-7a6 6 0 016-6zM2 9h4v12H2z"/><circle cx="4" cy="4" r="2"/></svg>
+            </div>
+            <div class="cc-info">
+              <span class="cc-label mono">LinkedIn</span>
+              <span class="cc-value">Connect Through LinkedIn</span>
+            </div>
+            <div class="cc-arrow">→</div>
+          </a>
+
+          <div class="contact-card location-card no-link">
+            <div class="cc-icon loc-icon">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/></svg>
+            </div>
+            <div class="cc-info">
+              <span class="cc-label mono">Location</span>
+              <span class="cc-value">Vizianagaram, Andhra Pradesh, India</span>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════ FOOTER ════════════════════════ -->
+  <footer class="footer">
+    <div class="footer-inner">
+      <span class="mono footer-copy">© 2025 Eluru Bhanushankar</span>
+      <span class="footer-sep">—</span>
+      <span class="mono footer-built">Designed & built with passion</span>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
